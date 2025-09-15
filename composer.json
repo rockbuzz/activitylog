@@ -1,17 +1,17 @@
 {
-    "name": "rmsramos/activitylog",
-    "description": "This is my package activitylog",
+    "name": "rockbuzz/activitylog",
+    "description": "Activity log package adapted to the company desires.",
     "keywords": [
-        "Rmsramos",
+        "Rockbuzz",
         "laravel",
         "activitylog"
     ],
-    "homepage": "https://github.com/rmsramos/activitylog",
+    "homepage": "https://github.com/rockbuzz/activitylog",
     "license": "MIT",
     "authors": [
         {
-            "name": "Rômulo Ramos",
-            "email": "rmsramos@gmail.com",
+            "name": "Rockbuzz",
+            "email": "rockbuzz@gmail.com",
             "role": "Developer"
         }
     ],
@@ -35,13 +35,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Rmsramos\\Activitylog\\": "src/",
-            "Rmsramos\\Activitylog\\Database\\Factories\\": "database/factories/"
+            "Rockbuzz\\Activitylog\\": "src/",
+            "Rockbuzz\\Activitylog\\Database\\Factories\\": "database/factories/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Rmsramos\\Activitylog\\Tests\\": "tests/",
+            "Rockbuzz\\Activitylog\\Tests\\": "tests/",
             "Workbench\\App\\": "workbench/app/"
         }
     },
@@ -73,10 +73,10 @@
     "extra": {
         "laravel": {
             "providers": [
-                "Rmsramos\\Activitylog\\ActivitylogServiceProvider"
+                "Rockbuzz\\Activitylog\\ActivitylogServiceProvider"
             ],
             "aliases": {
-                "Activitylog": "Rmsramos\\Activitylog\\Facades\\Activitylog"
+                "Activitylog": "Rockbuzz\\Activitylog\\Facades\\Activitylog"
             }
         }
     },

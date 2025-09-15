@@ -1,6 +1,6 @@
 <?php
 
-namespace Rmsramos\Activitylog\Traits;
+namespace Rockbuzz\Activitylog\Traits;
 
 use Illuminate\Database\Eloquent\Model;
 

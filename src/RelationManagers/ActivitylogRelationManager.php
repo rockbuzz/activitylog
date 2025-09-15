@@ -1,14 +1,14 @@
 <?php
 
-namespace Rmsramos\Activitylog\RelationManagers;
+namespace Rockbuzz\Activitylog\RelationManagers;
 
 use Filament\Forms\Form;
 use Filament\Resources\RelationManagers\RelationManager;
 use Filament\Tables\Actions\ViewAction;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Model;
-use Rmsramos\Activitylog\ActivitylogPlugin;
-use Rmsramos\Activitylog\Resources\ActivitylogResource;
+use Rockbuzz\Activitylog\ActivitylogPlugin;
+use Rockbuzz\Activitylog\Resources\ActivitylogResource;
 
 class ActivitylogRelationManager extends RelationManager
 {
