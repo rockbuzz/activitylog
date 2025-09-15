@@ -1,6 +1,6 @@
 <?php
 
-namespace Rmsramos\Activitylog;
+namespace Rockbuzz\Activitylog;
 
 use Filament\Support\Assets\Css;
 use Filament\Support\Facades\FilamentAsset;
@@ -22,7 +22,6 @@ class ActivitylogServiceProvider extends PackageServiceProvider
             ->hasInstallCommand(function (InstallCommand $installCommand) {
                 $installCommand
                     ->publishConfigFile()
-                    ->askToStarRepoOnGitHub('rmsramos/activitylog')
                     ->startWith(function (InstallCommand $installCommand) {
                         $installCommand->call('vendor:publish', [
                             '--provider' => "Spatie\Activitylog\ActivitylogServiceProvider",
@@ -38,6 +37,6 @@ class ActivitylogServiceProvider extends PackageServiceProvider
             Css::make('activitylog-styles', __DIR__ . '/../resources/dist/activitylog.css'),
         ];
 
-        FilamentAsset::register($assets, 'rmsramos/activitylog');
+        FilamentAsset::register($assets, 'rockbuzz/activitylog');
     }
 }

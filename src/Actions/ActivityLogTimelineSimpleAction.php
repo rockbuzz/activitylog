@@ -1,9 +1,9 @@
 <?php
 
-namespace Rmsramos\Activitylog\Actions;
+namespace Rockbuzz\Activitylog\Actions;
 
 use Filament\Actions\Action;
-use Rmsramos\Activitylog\Actions\Concerns\ActionContent;
+use Rockbuzz\Activitylog\Actions\Concerns\ActionContent;
 
 class ActivityLogTimelineSimpleAction extends Action
 {
